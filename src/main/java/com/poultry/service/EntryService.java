@@ -1,0 +1,13 @@
+
+package com.poultry.service;
+
+import com.poultry.model.Entry;
+import java.util.List;
+
+public interface EntryService {
+    List<Entry> getAllEntries();
+    Entry getEntryById(Long id);
+    Entry saveEntry(Entry entry);
+    Entry updateEntry(Long id, Entry entry);
+    void deleteEntry(Long id);
+}
